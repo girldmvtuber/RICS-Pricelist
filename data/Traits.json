@@ -15,7 +15,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Bloodlust_0": {
@@ -34,7 +34,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Kind_0": {
@@ -53,7 +53,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Psychopath_0": {
@@ -72,7 +72,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Cannibal_0": {
@@ -91,7 +91,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Abrasive_0": {
@@ -110,7 +110,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "TooSmart_0": {
@@ -132,7 +132,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Brawler_0": {
@@ -153,7 +153,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Masochist_0": {
@@ -172,7 +172,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NightOwl_0": {
@@ -191,7 +191,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Greedy_0": {
@@ -210,7 +210,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Jealous_0": {
@@ -229,7 +229,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Ascetic_0": {
@@ -248,7 +248,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Gay_0": {
@@ -267,7 +267,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Bisexual_0": {
@@ -286,7 +286,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Asexual_0": {
@@ -305,7 +305,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "AnnoyingVoice_0": {
@@ -324,7 +324,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "CreepyBreathing_0": {
@@ -343,7 +343,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Pyromaniac_0": {
@@ -362,7 +362,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Wimp_0": {
@@ -383,7 +383,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nimble_0": {
@@ -404,7 +404,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "FastLearner_0": {
@@ -425,7 +425,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SlowLearner_0": {
@@ -446,7 +446,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Undergrounder_0": {
@@ -465,7 +465,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Transhumanist_0": {
@@ -484,7 +484,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "BodyPurist_0": {
@@ -503,7 +503,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DislikesMen_0": {
@@ -522,7 +522,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DislikesWomen_0": {
@@ -541,7 +541,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "GreatMemory_0": {
@@ -560,7 +560,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Tough_0": {
@@ -579,7 +579,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "TorturedArtist_0": {
@@ -598,7 +598,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Gourmand_0": {
@@ -617,7 +617,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "QuickSleeper_0": {
@@ -638,7 +638,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_-1": {
@@ -659,7 +659,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_1": {
@@ -680,7 +680,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "SpeedOffset_2": {
@@ -701,7 +701,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_2": {
@@ -720,7 +720,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_1": {
@@ -739,7 +739,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "DrugDesire_-1": {
@@ -758,7 +758,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_2": {
@@ -777,7 +777,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_1": {
@@ -796,7 +796,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_-1": {
@@ -815,7 +815,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "NaturalMood_-2": {
@@ -834,7 +834,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_2": {
@@ -855,7 +855,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_1": {
@@ -876,7 +876,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_-1": {
@@ -897,7 +897,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Nerves_-2": {
@@ -918,7 +918,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Neurotic_1": {
@@ -940,7 +940,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Neurotic_2": {
@@ -962,7 +962,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_2": {
@@ -983,7 +983,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_1": {
@@ -1004,7 +1004,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_-1": {
@@ -1025,7 +1025,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Industriousness_-2": {
@@ -1046,7 +1046,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_2": {
@@ -1067,7 +1067,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_1": {
@@ -1088,7 +1088,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_-1": {
@@ -1109,7 +1109,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "PsychicSensitivity_-2": {
@@ -1130,7 +1130,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ShootingAccuracy_1": {
@@ -1152,7 +1152,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "ShootingAccuracy_-1": {
@@ -1174,7 +1174,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_2": {
@@ -1195,7 +1195,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_1": {
@@ -1216,7 +1216,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_-1": {
@@ -1237,7 +1237,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Beauty_-2": {
@@ -1258,7 +1258,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Immunity_1": {
@@ -1279,7 +1279,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Immunity_-1": {
@@ -1298,7 +1298,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Core",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Delicate_0": {
@@ -1317,7 +1317,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "Recluse_0": {
@@ -1336,200 +1336,89 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Biotech",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
-  "PerfectMemory_0": {
-    "DefName": "PerfectMemory",
-    "Name": "Perfect memory",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} has outstanding memory, both in terms of retaining information but also muscle memory. {PAWN_possessive} skills will never decay.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Occultist_0": {
-    "DefName": "Occultist",
-    "Name": "Occultist",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} has deep knowledge of the twisted patterns of dark psychic energy. {PAWN_pronoun} can study unnatural entities faster than others. {PAWN_pronoun} will also periodically teach this inhuman knowledge to others when {PAWN_pronoun} gets the chance.",
+  "AIRobot_BaseTrait_1": {
+    "DefName": "AIRobot_BaseTrait",
+    "Name": "Robot",
+    "Degree": 1,
+    "Description": "NAME is an robot. As a robot HE is a bit faster and not really sensible for psychic phenomena.",
     "Stats": [
-      "+1 Study efficiency",
-      "+0.5 Entity study rate"
+      "+0.1 Move speed",
+      "+0.2 Global work speed",
+      "-1 Psychic sensitivity",
+      "+0.95 Toxic resistance",
+      "-0.9 Mental break threshold"
     ],
     "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 375,
-    "RemovePrice": 625,
+    "CanAdd": true,
+    "CanRemove": true,
+    "AddPrice": 264,
+    "RemovePrice": 2203,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
+    "ModSource": "Misc. Robots",
+    "modactive": false,
     "Version": 1
   },
-  "Joyous_0": {
-    "DefName": "Joyous",
-    "Name": "Joyous",
+  "VCEF_Fisherman_0": {
+    "DefName": "VCEF_Fisherman",
+    "Name": "Fisherman",
     "Degree": 0,
-    "Description": "{PAWN_nameDef} has the ability to make everyone feel better and inspire them to be the best version of themselves.",
+    "Description": "{PAWN_nameDef} enjoys the solitude and tranquility inherent to long fishing sessions. {PAWN_pronoun} will prefer fishing above other activities.",
     "Stats": [],
     "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
+    "CanAdd": true,
+    "CanRemove": true,
     "AddPrice": 150,
     "RemovePrice": 250,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
+    "ModSource": "Vanilla Fishing Expanded",
+    "modactive": false,
     "Version": 1
   },
-  "BodyMastery_0": {
-    "DefName": "BodyMastery",
-    "Name": "Body mastery",
+  "VFEP_WarcasketTrait_0": {
+    "DefName": "VFEP_WarcasketTrait",
+    "Name": "Warcasket",
     "Degree": 0,
-    "Description": "{PAWN_nameDef} doesn't have basic needs like eating, sleeping, or comfort. {PAWN_possessive} body is driven by some unknown mechanism, which has turned {PAWN_possessive} eyes completely white.",
+    "Description": "{PAWN_nameDef} is entombed in a warcasket. No amount of pain will have an effect on them, and they can never go into a pain shock or drop unconscious due to pain. Because of how bulky the armor is and how much energy it takes to use it, {PAWN_nameDef} is not capable of doing any work.",
     "Stats": [],
     "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
+    "CanAdd": true,
+    "CanRemove": true,
     "AddPrice": 150,
     "RemovePrice": 250,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
+    "ModSource": "Vanilla Factions Expanded - Pirates",
+    "modactive": false,
     "Version": 1
   },
-  "Disturbing_0": {
-    "DefName": "Disturbing",
-    "Name": "Disturbing",
+  "VFEP_Shellcasket_0": {
+    "DefName": "VFEP_Shellcasket",
+    "Name": "Shellcasket",
     "Degree": 0,
-    "Description": "{PAWN_nameDef} is a peculiar person who seems fixated on horrendous ideas. Talking to {PAWN_objective} is often upsetting.",
+    "Description": "{PAWN_nameDef} was entombed in a warcasket, and then brutally pulled out of one. The neural and nerve damage from being unplugged is so severe that {PAWN_nameDef} is in constant, agonizing pain and can barely assemble his thoughts. Only installing {PAWN_nameDef} back in a warcasket can cure the symptoms.",
     "Stats": [],
     "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
+    "CanAdd": true,
+    "CanRemove": true,
     "AddPrice": 150,
     "RemovePrice": 250,
     "BypassLimit": false,
     "CustomName": false,
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "VoidFascination_0": {
-    "DefName": "VoidFascination",
-    "Name": "Void fascination",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef} is strangely intrigued by unnatural entities and is easily enthralled by them.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": false,
-    "CanRemove": false,
-    "AddPrice": 150,
-    "RemovePrice": 250,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Anomaly",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_2": {
-    "DefName": "Hygienic",
-    "Name": "Germaphobe",
-    "Degree": 2,
-    "Description": "[PAWN_name] is obsessed with germs and will wash much more frequently than normal.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 240,
-    "RemovePrice": 400,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_1": {
-    "DefName": "Hygienic",
-    "Name": "Hygienic",
-    "Degree": 1,
-    "Description": "[PAWN_name] is very hygienic and will wash more frequently.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_-1": {
-    "DefName": "Hygienic",
-    "Name": "Unhygienic",
-    "Degree": -1,
-    "Description": "[PAWN_name] is very unhygienic and will wash less frequently.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
-    "Version": 1
-  },
-  "Hygienic_-2": {
-    "DefName": "Hygienic",
-    "Name": "Slob",
-    "Degree": -2,
-    "Description": "[PAWN_name] has very low standards of cleanliness and will only wash when they absolutely have to.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 240,
-    "RemovePrice": 400,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Dubs Bad Hygiene",
-    "modactive": true,
+    "ModSource": "Vanilla Factions Expanded - Pirates",
+    "modactive": false,
     "Version": 1
   },
   "VPE_Thrall_0": {
@@ -1548,67 +1437,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Psycasts Expanded",
-    "modactive": true,
-    "Version": 1
-  },
-  "HAR_Xenophobia_1": {
-    "DefName": "HAR_Xenophobia",
-    "Name": "Xenophobe",
-    "Degree": 1,
-    "Description": "[PAWN_name] hates and distrusts xenos. They see them as little more than animals.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Humanoid Alien Races",
-    "modactive": true,
-    "Version": 1
-  },
-  "HAR_Xenophobia_-1": {
-    "DefName": "HAR_Xenophobia",
-    "Name": "Xenophile",
-    "Degree": -1,
-    "Description": "[PAWN_name] thinks aliens are exotic and interesting. They would love to get to know them more and wouldn't mind forming relationships with them.",
-    "Stats": [],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "Humanoid Alien Races",
-    "modactive": true,
-    "Version": 1
-  },
-  "Faith_0": {
-    "DefName": "Faith",
-    "Name": "Faith",
-    "Degree": 0,
-    "Description": "{PAWN_nameDef}'s faith is firm. It allows {PAWN_objective} to better handle pressure and power through pain.",
-    "Stats": [
-      "+0.1 Pain shock threshold",
-      "-0.15 Mental break threshold"
-    ],
-    "Conflicts": [],
-    "CanAdd": true,
-    "CanRemove": true,
-    "AddPrice": 194,
-    "RemovePrice": 324,
-    "BypassLimit": false,
-    "CustomName": false,
-    "KarmaTypeForAdding": null,
-    "KarmaTypeForRemoving": null,
-    "ModSource": "NewRatkinPlus",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_AbsentMinded_0": {
@@ -1627,7 +1456,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Eccentric_0": {
@@ -1646,7 +1475,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Perfectionist_0": {
@@ -1665,7 +1494,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Coward_0": {
@@ -1684,7 +1513,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Brave_0": {
@@ -1706,7 +1535,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Clumsy_0": {
@@ -1725,7 +1554,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_HeatInclined_0": {
@@ -1746,7 +1575,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ColdInclined_0": {
@@ -1767,7 +1596,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_HeavySleeper_0": {
@@ -1786,7 +1615,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Neat_0": {
@@ -1805,7 +1634,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Slob_0": {
@@ -1824,7 +1653,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Workaholic_0": {
@@ -1843,7 +1672,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_IronStomach_0": {
@@ -1862,7 +1691,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_AnimalLover_0": {
@@ -1881,7 +1710,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_AnimalHater_0": {
@@ -1900,7 +1729,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_BigBoned_0": {
@@ -1919,7 +1748,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Rebel_0": {
@@ -1938,7 +1767,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Submissive_0": {
@@ -1957,7 +1786,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Vengeful_0": {
@@ -1976,7 +1805,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Technophobe_0": {
@@ -1995,7 +1824,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_FunLoving_0": {
@@ -2014,7 +1843,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Dunce_0": {
@@ -2036,7 +1865,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_MartialArtist_0": {
@@ -2055,7 +1884,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Snob_0": {
@@ -2074,7 +1903,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Squeamish_0": {
@@ -2093,7 +1922,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Anxious_0": {
@@ -2112,7 +1941,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Insatiable_0": {
@@ -2131,7 +1960,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Prude_0": {
@@ -2150,7 +1979,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_CouchPotato_0": {
@@ -2169,7 +1998,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_CatPerson_0": {
@@ -2188,7 +2017,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_DogPerson_0": {
@@ -2207,7 +2036,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Prodigy_0": {
@@ -2228,7 +2057,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Menagerist_0": {
@@ -2247,7 +2076,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ChildOfSea_0": {
@@ -2266,7 +2095,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ChildOfMountain_0": {
@@ -2285,7 +2114,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_MadSurgeon_0": {
@@ -2306,7 +2135,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_DrunkenMaster_0": {
@@ -2325,7 +2154,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Kleptomaniac_0": {
@@ -2344,7 +2173,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Stoner_0": {
@@ -2363,7 +2192,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Lush_0": {
@@ -2382,7 +2211,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Wanderlust_0": {
@@ -2403,7 +2232,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Insomniac_0": {
@@ -2422,7 +2251,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_WorldWeary_0": {
@@ -2441,7 +2270,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Desensitized_0": {
@@ -2460,7 +2289,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_RefinedPalate_0": {
@@ -2479,7 +2308,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Academian_0": {
@@ -2500,7 +2329,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Groundbreaker_0": {
@@ -2522,7 +2351,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Gastronomist_0": {
@@ -2543,7 +2372,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Ecologist_0": {
@@ -2565,7 +2394,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Tycoon_0": {
@@ -2586,7 +2415,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ThickSkinned_0": {
@@ -2605,7 +2434,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_ThinSkinned_0": {
@@ -2624,7 +2453,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   },
   "VTE_Schizoid_0": {
@@ -2643,7 +2472,7 @@
     "KarmaTypeForAdding": null,
     "KarmaTypeForRemoving": null,
     "ModSource": "Vanilla Traits Expanded",
-    "modactive": true,
+    "modactive": false,
     "Version": 1
   }
 }
