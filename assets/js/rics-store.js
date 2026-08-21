@@ -1,5 +1,9 @@
 // assets/js/rics-store.js
 class RICSStore {
+    static BASE_MOD_SOURCES = new Set([
+        'core', 'rimworld', 'royalty', 'ideology', 'biotech', 'anomaly', 'odyssey'
+    ]);
+
     constructor() {
         this.data = { items: [], events: [], traits: [], races: [], weather: [], commands: [], mods: [] };
         this.filteredData = { items: [], events: [], traits: [], races: [], weather: [], commands: [], mods: [] };
@@ -83,14 +87,17 @@ class RICSStore {
 
     async loadAllData() {
         this.loadFailed = false;
+
+        await this.loadJson('mods', 'data/ActiveMods.json', this.processModsData.bind(this));
+        this.buildActiveModIndex();
+
         const promises = [
             this.loadJson('items', 'data/StoreItems.json', this.processItemsData.bind(this)),
             this.loadJson('traits', 'data/Traits.json', this.processTraitsData.bind(this)),
             this.loadJson('races', 'data/RaceSettings.json', this.processRacesData.bind(this)),
             this.loadJson('events', 'data/Incidents.json', this.processEventsData.bind(this)),
             this.loadJson('weather', 'data/Weather.json', this.processWeatherData.bind(this)),
-            this.loadJson('commands', 'data/CommandSettings.json', this.processCommandsData.bind(this)),
-			this.loadJson('mods', 'data/ActiveMods.json', this.processModsData.bind(this))
+            this.loadJson('commands', 'data/CommandSettings.json', this.processCommandsData.bind(this))
         ];
 
         await Promise.allSettled(promises);
@@ -130,6 +137,24 @@ class RICSStore {
         }
     }
 
+
+    buildActiveModIndex() {
+        this.activeModNames = new Set(
+            (this.data.mods || [])
+                .map(mod => (mod.name || '').trim().toLowerCase())
+                .filter(Boolean)
+        );
+    }
+
+    isFromActiveMod(entry, modName) {
+        if (entry.modactive === true) return true;
+        if (!this.activeModNames || this.activeModNames.size === 0) return true;
+        const name = (modName || '').trim().toLowerCase();
+        if (!name || name === 'unknown') return true;
+        if (RICSStore.BASE_MOD_SOURCES.has(name)) return true;
+        return this.activeModNames.has(name);
+    }
+
     // ==================== COLOR & PROCESSORS (same as before) ====================
     convertRimWorldColors(text) {
         if (!text || typeof text !== 'string') return text;
@@ -156,7 +181,7 @@ class RICSStore {
                 enabled: itemData.Enabled !== false,
                 modactive: itemData.modactive === true   // NEW
             }))
-            .filter(item => item.modactive)               // ← Only show active mods
+            .filter(item => this.isFromActiveMod(item, item.mod))   // ← Only show active mods
             .filter(item => (item.enabled || item.isUsable || item.isEquippable || item.isWearable))
             .filter(item => item.price > 0);
     }
@@ -172,7 +197,7 @@ class RICSStore {
                 enabled: eventData.Enabled !== false,
                 modactive: eventData.modactive === true   // NEW
             }))
-            .filter(event => event.modactive)             // ← Only show active mods
+            .filter(event => this.isFromActiveMod(event, event.modSource))   // ← Only show active mods
             .filter(event => event.enabled && event.baseCost > 0);
     }
 
@@ -192,7 +217,7 @@ class RICSStore {
                 modSource: traitData.ModSource || 'Unknown',
                 modactive: traitData.modactive === true   // NEW
             }))
-            .filter(trait => trait.modactive)               // ← Only show active mods
+            .filter(trait => this.isFromActiveMod(trait, trait.modSource))   // ← Only show active mods
             .filter(trait => trait.canAdd || trait.canRemove)
             .filter(trait => trait.addPrice > 0 || trait.removePrice > 0);
     }
@@ -209,7 +234,7 @@ class RICSStore {
                 enabled: weatherData.Enabled !== false,
                 modactive: weatherData.modactive === true   // NEW
             }))
-            .filter(weather => weather.modactive)         // ← Only show active mods
+            .filter(weather => this.isFromActiveMod(weather, weather.modSource))   // ← Only show active mods
             .filter(weather => weather.enabled && weather.baseCost > 0);
     }
 
@@ -504,7 +529,7 @@ processRacesData(racesObject) {
         `).join('');
     }
 
-    renderEvents() { /* same as before */ 
+    renderEvents() { /* same as before */
         const tbody = document.getElementById('events-tbody');
         const events = this.filteredData.events;
         if (events.length === 0) { tbody.innerHTML = '<tr><td colspan="3" style="text-align:center;padding:40px;">No events found</td></tr>'; return; }
@@ -525,7 +550,7 @@ processRacesData(racesObject) {
             tbody.innerHTML = '<tr><td colspan="4" style="text-align:center;padding:40px;">No traits found</td></tr>';
             return;
         }
-    
+
         tbody.innerHTML = traits.map(trait => {
             const coloredName = this.convertRimWorldColors(trait.name);
             return `
@@ -582,8 +607,8 @@ processRacesData(racesObject) {
 			html += `
 				<details class="race-group" open>
 					<summary>
-						<strong>${this.escapeHtml(race.name)}</strong> 
-						— Price: <strong>${race.basePrice}</strong> 
+						<strong>${this.escapeHtml(race.name)}</strong>
+						— Price: <strong>${race.basePrice}</strong>
 						• ${ageRange}
 						${genders ? ` • Genders: ${genders}` : ''}
 						${race.allowCustomXenotypes ? ' • Custom xenotypes allowed' : ''}
@@ -787,7 +812,7 @@ processRacesData(racesObject) {
         `;
     }
 
-    renderWeather() { /* unchanged */ 
+    renderWeather() { /* unchanged */
         const tbody = document.getElementById('weather-tbody');
         const weather = this.filteredData.weather;
         if (weather.length === 0) { tbody.innerHTML = '<tr><td colspan="4" style="text-align:center;padding:40px;">No weather found</td></tr>'; return; }
@@ -813,7 +838,7 @@ processRacesData(racesObject) {
         tbody.innerHTML = mods.map(mod => {
             let steamLink = '—';
             if (mod.steamId) {
-                steamLink = `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.steamId}" 
+                steamLink = `<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=${mod.steamId}"
                                target="_blank" rel="noopener" class="steam-link">
                                Open on Steam Workshop
                              </a>`;
